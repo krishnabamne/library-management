@@ -32,5 +32,4 @@ public class Book {
 
     private boolean deleted = false;
 
-    private int num;
 }
