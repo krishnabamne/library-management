@@ -9,4 +9,5 @@ public class BookRequest {
     private String category;
     private String isbn;
     private int totalCopies;
+    private int copies;
 }
