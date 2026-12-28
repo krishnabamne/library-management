@@ -31,4 +31,6 @@ public class Book {
     private int availableCopies;
 
     private boolean deleted = false;
+
+    private int num;
 }
